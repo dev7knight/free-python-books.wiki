@@ -4,7 +4,7 @@ these books are for python they will help you get started with python. you can a
 to find some python scripts you can read and learn from**
 -----------------------------------------------------------------------------------
 ## Installing
-type: $git clone https://github.com/dev7knight/free-python-books/
+type: `git clone https://github.com/dev7knight/free-python-books/`
 -----------------------------------------------------------------------------------
 
 ### Contact me:
